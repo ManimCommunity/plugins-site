@@ -3,7 +3,8 @@
         "chanim",
         "statanim",
         "llmanim",
-        "qual-manim"
+        "qual-manim",
+        "chempal"
     ],
     "exclude": [
         "manim-ext",
